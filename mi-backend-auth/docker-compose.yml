@@ -1,0 +1,13 @@
+services:
+  postgres-db:
+    image: postgres:15-alpine
+    container_name: api-db
+    restart: always
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: Sedenl
+      POSTGRES_PASSWORD: po90qw21
+      POSTGRES_DB: nestdb
+    volumes:
+      - ./postgres-data:/var/lib/postgresql/data

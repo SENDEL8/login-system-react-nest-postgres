@@ -1,0 +1,59 @@
+# === FRONTEND ===
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# === BACKEND ===
+# Compiled output
+/build
+
+# Tests
+/coverage
+/.nyc_output
+
+# IDE - VSCode (más completo que frontend)
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# dotenv environment variable files
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# Temp directories
+.temp
+.tmp
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Diagnostic reports (Node.js reports)
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
